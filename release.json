@@ -1,0 +1,12 @@
+[
+  {
+    "version": "v4.20.1",
+    "shell": {
+      "sha512": "8e3d13fbe68072619076a136fc931cf26046b88c8b28ed3c661f8091eb9d6d7366d7799c642254b3c8fbb1e75d41a94c74b98aa05667a78d4e061d5251c6f82b"
+    },
+    "framework": {
+      "sha512": "23713a7d8e93348dd5d89d624f4f4d43444b8b2b9b6d36610e54ea57405b43113746f115ef8fc1550b0696a5dff14e3a08947b13aa6df6b0d98c9a4dc790840e"
+    },
+    "updatedAt": "2026-12-27T15:24:59.380Z"
+  }
+]
